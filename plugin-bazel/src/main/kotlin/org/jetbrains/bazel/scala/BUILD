@@ -6,6 +6,8 @@ kt_jvm_library(
     visibility = ["//visibility:public"],
     deps = [
         "//commons/src/main/kotlin/org/jetbrains/bazel/annotations",
+        "//plugin-bazel/src/main/kotlin/org/jetbrains/bazel/config",
         "//rules_intellij/intellij_platform_sdk:plugin_api",
+        "//rules_intellij/third_party/scala",
     ],
 )

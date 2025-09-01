@@ -1,0 +1,5 @@
+<idea-plugin>
+  <extensions defaultExtensionNs="org.jetbrains.sbt">
+    <buildToolModuleHandler implementation="org.jetbrains.bazel.scala.BazelBuildToolModuleHandler" />
+  </extensions>
+</idea-plugin>

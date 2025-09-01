@@ -71,6 +71,10 @@
     config-file="withTerminal.xml"
     optional="true"
   >org.jetbrains.plugins.terminal</depends>
+  <depends
+    config-file="withScala.xml"
+    optional="true"
+  >org.jetbrains.plugins.scala</depends>
 
   <extensionPoints>
     <extensionPoint

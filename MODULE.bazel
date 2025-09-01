@@ -308,6 +308,14 @@ java_import(
 )
 """
 
+_SCALA_BUILD_FILE = """
+java_import(
+    name = "scala",
+    jars = glob(["Scala/lib/*.jar", "Scala/lib/modules/*.jar"]),
+    visibility = ["//visibility:public"],
+)
+"""
+
 _CLION_BUILD_FILE = """
 java_import(
     name = "cpp",
@@ -390,6 +398,18 @@ http_archive(
     build_file_content = _GO_BUILD_FILE,
     sha256 = GO_PLUGIN_251_SHA,
     url = GO_PLUGIN_251_URL,
+)
+
+
+SCALA_PLUGIN_251_URL = "https://plugins.jetbrains.com/maven/com/jetbrains/plugins/org.intellij.scala/2025.1.32/org.intellij.scala-2025.1.32.zip"
+
+SCALA_PLUGIN_251_SHA = "63a14dbe3abc3200f49cfe424c80274fb92f5b8c5b1d25f80037a29e99d623af"
+
+http_archive(
+    name = "scala_2025_1",
+    build_file_content = _SCALA_BUILD_FILE,
+    sha256 = SCALA_PLUGIN_251_SHA,
+    url = SCALA_PLUGIN_251_URL,
 )
 
 CLION_251_SHA = "5e441b2ddb22811f2f2d3a2db4c177398b6c70bd149c66c4f3fd1915ff8d3c71"
@@ -576,6 +596,17 @@ http_archive(
     build_file_content = _GO_BUILD_FILE,
     sha256 = GO_PLUGIN_252_SHA,
     url = GO_PLUGIN_252_URL,
+)
+
+SCALA_PLUGIN_252_URL = "https://plugins.jetbrains.com/maven/com/jetbrains/plugins/org.intellij.scala/2025.2.29/org.intellij.scala-2025.2.29.zip"
+
+SCALA_PLUGIN_252_SHA = "6ebf09fdbd12454e2df5bfd3bf908c8935ad9f83130114930c7a35587bc0609e"
+
+http_archive(
+    name = "scala_2025_2",
+    build_file_content = _SCALA_BUILD_FILE,
+    sha256 = SCALA_PLUGIN_252_SHA,
+    url = SCALA_PLUGIN_252_URL,
 )
 
 ANDROID_PLUGIN_252_URL = "https://plugins.jetbrains.com/maven/com/jetbrains/plugins/org.jetbrains.android/%s/org.jetbrains.android-%s.zip" % (SDK_252_PLUGIN_REPOSITORY_VERSION, SDK_252_PLUGIN_REPOSITORY_VERSION)
